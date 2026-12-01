@@ -35,6 +35,7 @@ ALLOWED_SOURCE_TOPIC_MAP = {
 }
 
 ALLOWED_INTERNAL_SOURCES = {
+    "INTERNAL-PRINT-FINISHING-20261201": "用户提供的印刷工艺参考图与金尊设计交付口径",
     "INTERNAL-FEISHU-SOP-2026": "飞书与公司内部协作规范",
     "INTERNAL-CS-SOP-2026": "客服内部服务规范与各平台售后规则",
     "INTERNAL-DESIGN-SOP-2026": "电商视觉规范与内部设计流程",
