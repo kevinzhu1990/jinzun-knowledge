@@ -22,14 +22,15 @@ def is_formal(question):
 
 def test_all_role_questions_are_ready_for_formal_exam():
     questions = load_questions()
-    assert len(questions) == 315
+    assert len(questions) == 347
+    assert len([q for q in questions if not q["id"].startswith("PRINT-")]) == 315
     assert all(is_formal(question) for question in questions)
 
 
 def test_legacy_role_questions_have_traceable_internal_sources_and_realistic_options():
     questions = [
         question for question in load_questions()
-        if not str(question.get("id", "")).startswith(("OPS-", "WDT-"))
+        if not str(question.get("id", "")).startswith(("OPS-", "WDT-", "PRINT-"))
     ]
     assert len(questions) == 64
     forbidden = ("只发表情", "随便猜", "不回答", "保存个人密码", "直接删掉原文", "客户星座")

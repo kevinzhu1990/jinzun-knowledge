@@ -424,7 +424,7 @@ def test_generated_json_matches_source_and_preserves_archived_non_wdt_questions(
     assert len(actual) == 121
 
     archived = json.loads(module.ARCHIVE_JSON.read_text(encoding="utf-8"))
-    output_non_wdt = [question for question in output if not question["id"].startswith("WDT-")]
+    output_non_wdt = [question for question in output if not question["id"].startswith(("WDT-", "PRINT-"))]
     archived_non_wdt = [question for question in archived if not question["id"].startswith("WDT-")]
     assert output_non_wdt == archived_non_wdt
 

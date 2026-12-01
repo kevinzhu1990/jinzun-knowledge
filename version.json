@@ -1,7 +1,7 @@
 {
-  "buildVersion": "20261119-exam-table7",
+  "buildVersion": "20261201-print-finishing1",
   "desktopVersion": "1.0.0",
-  "updatedAt": "2026-11-19T09:00:00+08:00",
-  "notes": "自动启用考试成绩记录（新版），新成绩写入新表；后台可读的历史正式成绩分批幂等补入，保留旧表、账号与配置；页面显示新版入口及补入进度，原记录与副本不重复计分",
-  "productHash": "37922361a05757efb6e134a4cf82b085bf29f8209d27eaf41fb125dad3dc3fa8"
+  "updatedAt": "2026-12-01T12:00:00+08:00",
+  "notes": "美工题库新增8组印刷工艺学习卡、32道正式考试题，保留原有题目与成绩同步逻辑；原图留档，明确覆膜、烫印、UV和镭射等工艺的效果与适用边界",
+  "productHash": "efc6da9db303c086af265d24e6dc31a0fb62476998622b9a361b1cf904e5affb"
 }
